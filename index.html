@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="output.css" />
+    <title>TodoMVC</title>
+  </head>
+
+  <body class="bg-gray-200">
+    <!-- Heading -->
+    <header>
+      <h1 class="text-4xl text-center text-red-700 m-5 p-5">Todos</h1>
+    </header>
+
+    <!-- Input & Toggle -->
+    <section class="text-center w-full max-w-120 mx-auto">
+      <div class="bg-white space-x-10 p-3 shadow-2xl">
+        <button id="toggleAll" class="text-2xl">v</button>
+
+        <input
+          id="newTask"
+          type="text"
+          placeholder="What needs to be done?"
+          class="text-2xl placeholder:italic"
+        />
+      </div>
+    </section>
+
+    <!-- Task Container -->
+    <section class="w-full max-w-120 mx-auto">
+      <div id="taskContainer" class="bg-white shadow-2xl"></div>
+    </section>
+
+    <!-- Footer -->
+    <section class="w-full max-w-120 mx-auto bg-white">
+      <div
+        id="footer"
+        class="text-xs flex w-full max-w-2xl p-3 mx-auto border-t border-gray-300"
+      >
+        <span id="itemsLeft" class="flex-1">items</span>
+
+        <div id="buttons" class="flex gap-3 left-1/2 -translate-x-1/2">
+          <button id="all">All</button>
+          <button id="active">Active</button>
+          <button id="completed">Completed</button>
+        </div>
+
+        <button id="clearCompleted" class="ml-auto">Clear Completed</button>
+      </div>
+    </section>
+
+    <!-- Instructions -->
+    <section
+      class="w-full max-w-120 mx-auto text-center p-5 text-xs text-gray-500 space-y-1"
+    >
+      <div>Double-click to edit a todo</div>
+      <div>Created by the TodoMVC Team</div>
+      <div>Part of TodoMVC</div>
+    </section>
+
+    <!-- Task Template -->
+    <template id="taskTemplate">
+      <div
+        id="taskDiv"
+        class="bg-white shadow-2xl flex items-center gap-4 p-4 border-b border-gray-200 group"
+      >
+        <button
+          id="completedBtn"
+          class="w-6 h-6 border border-gray-400 rounded-full shrink-0"
+        ></button>
+
+        <span id="taskText" class="flex-1 text-lg"></span>
+
+        <button id="deleteBtn" class="text-gray-300 text-xl invisible group-hover:visible">x</button>
+      </div>
+    </template>
+
+    <script type="module" src="script1.js"></script>
+  </body>
+</html>
